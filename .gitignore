@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+data/warehouse/*.duckdb
+data/warehouse/*.duckdb.wal
+data/warehouse/*.sqlite
+*.egg-info/
+dist/
+build/
+.DS_Store

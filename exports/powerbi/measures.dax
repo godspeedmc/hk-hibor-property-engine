@@ -1,0 +1,108 @@
+// ============================================================================
+// Hong Kong HIBOR, Liquidity & Property Transaction Sensitivity Engine
+// Institutional DAX Measure Library (Power BI Star Schema)
+// ============================================================================
+
+// --- 1. Interbank Liquidity & H-Plan Cap Compression ---
+Latest 1M HIBOR (%) =
+VAR MaxDate = MAX(fact_daily_liquidity_rates[date])
+RETURN
+CALCULATE(
+    AVERAGE(fact_daily_liquidity_rates[hibor_1m]),
+    fact_daily_liquidity_rates[date] = MaxDate
+)
+
+Latest Effective H-Plan Rate (%) =
+VAR MaxDate = MAX(fact_daily_liquidity_rates[date])
+RETURN
+CALCULATE(
+    AVERAGE(fact_daily_liquidity_rates[effective_h_plan_rate]),
+    fact_daily_liquidity_rates[date] = MaxDate
+)
+
+H-Plan Cap Compression (bps) =
+AVERAGEX(
+    fact_daily_liquidity_rates,
+    MAX(0, (fact_daily_liquidity_rates[h_plan_uncapped_rate] - fact_daily_liquidity_rates[h_plan_cap_rate]) * 100)
+)
+
+Pct Trading Days Cap-Bound =
+DIVIDE(
+    CALCULATE(COUNTROWS(fact_daily_liquidity_rates), fact_daily_liquidity_rates[is_cap_bound] = 1),
+    COUNTROWS(fact_daily_liquidity_rates)
+)
+
+Rolling 90D HIBOR Volatility (pp) =
+AVERAGE(fact_daily_liquidity_rates[hibor_1m_vol90])
+
+Aggregate Balance (HK$ Bn) =
+DIVIDE(AVERAGE(fact_daily_liquidity_rates[closing_balance_hkd_m]), 1000)
+
+// --- 2. Mortgage Originations, Approval-to-Drawdown & Credit Risk ---
+Total New Mortgage Approvals (HK$ Bn) =
+DIVIDE(SUM(fact_monthly_transmission[new_loans_approved_hkd_m]), 1000)
+
+Total New Mortgage Drawdowns (HK$ Bn) =
+DIVIDE(SUM(fact_monthly_transmission[new_loans_drawn_hkd_m]), 1000)
+
+Approval to Drawdown Conversion =
+DIVIDE(
+    SUM(fact_monthly_transmission[new_loans_drawn_hkd_m]),
+    SUM(fact_monthly_transmission[new_loans_approved_hkd_m])
+)
+
+Secondary ASP Volume (Total Units) =
+SUM(fact_monthly_transmission[res_asp_secondary_cnt])
+
+Secondary ASP YoY (%) =
+AVERAGE(fact_monthly_transmission[sec_vol_yoy_pct])
+
+Latest Negative Equity Cases =
+VAR LastMonth = MAX(fact_monthly_transmission[year_month])
+RETURN
+CALCULATE(
+    MAX(fact_monthly_transmission[neg_equity_cases]),
+    fact_monthly_transmission[year_month] = LastMonth
+)
+
+Latest Delinquency Ratio >3M (%) =
+VAR LastMonth = MAX(fact_monthly_transmission[year_month])
+RETURN
+CALCULATE(
+    AVERAGE(fact_monthly_transmission[delinquency_ratio_3m_pct]),
+    fact_monthly_transmission[year_month] = LastMonth
+)
+
+// --- 3. Dual Affordability Indices & Carry Spread ---
+Constant-Policy PTI (Fixed 70% LTV %) =
+AVERAGE(fact_segment_affordability[pti_constant_policy_pct])
+
+Policy-Adjusted Effective PTI (%) =
+AVERAGE(fact_segment_affordability[pti_policy_adjusted_pct])
+
+Policy Affordability Relief Delta (pp) =
+[Policy-Adjusted Effective PTI (%)] - [Constant-Policy PTI (Fixed 70% LTV %)]
+
+Stressed DSR Headroom (pp) =
+AVERAGE(fact_segment_affordability[dsr_headroom_pct])
+
+Gross Rental Yield (%) =
+AVERAGE(fact_segment_affordability[gross_rental_yield_pct])
+
+Rent vs Mortgage Carry Spread (%) =
+AVERAGE(fact_segment_affordability[rent_vs_mortgage_carry_pct])
+
+// --- 4. Econometric Sensitivity & Stress Testing ---
+Segment Rate Elasticity (/+100bps %) =
+AVERAGE(fact_segment_elasticity[rate_elasticity_100bps_pct])
+
+VAR 6M Cum Secondary Shock (+50bps HIBOR) =
+CALCULATE(
+    AVERAGE(fact_var_irf[cum_response_pct]),
+    fact_var_irf[shock_id] = "hibor_plus_50bps",
+    fact_var_irf[target_key] = "secondary_asp_volume",
+    fact_var_irf[horizon_month] = 6
+)
+
+Simulated NII Compression on HK$120B Book (HK$ Mn) =
+-120000 * DIVIDE([H-Plan Cap Compression (bps)], 10000)
