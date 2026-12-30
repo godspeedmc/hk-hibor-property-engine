@@ -406,6 +406,10 @@ function svgLineChart(containerId, seriesList, xLabels, opts = {}) {
 
   const allY = [];
   seriesList.forEach(s => s.data.forEach(v => { if (v !== null && !Number.isNaN(v)) allY.push(v); }));
+  if (opts.band) {
+    opts.band.lo.forEach(v => { if (v !== null && !Number.isNaN(v)) allY.push(v); });
+    opts.band.hi.forEach(v => { if (v !== null && !Number.isNaN(v)) allY.push(v); });
+  }
   if (opts.zeroLine) allY.push(0);
   if (opts.refLine !== undefined) allY.push(opts.refLine);
   let yMin = Math.min(...allY), yMax = Math.max(...allY);
