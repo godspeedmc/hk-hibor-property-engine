@@ -1,0 +1,46 @@
+{
+  "data_mode": "calibrated_demo",
+  "generated_at_utc": "2026-12-30T06:24:17.240422+00:00",
+  "date_range": {
+    "start": "2010-01-01",
+    "end": "2026-11-30"
+  },
+  "note": "Historically calibrated 2010\u20132026 Hong Kong monetary, mortgage & property baseline. Run `make fetch-live` or trigger the GitHub Actions Live Refresh workflow to replace with live official HKMA Open API, RVD, and Land Registry (DATA.GOV.HK) feeds.",
+  "files": {
+    "hkma_hibor_daily.csv": {
+      "source_mode": "calibrated_demo",
+      "rows": 4412,
+      "sha256": "d283412bd8462223fcd9c85e31e43690be7d36babbb39762f4a9e25dd4483158"
+    },
+    "hkma_liquidity_daily.csv": {
+      "source_mode": "calibrated_demo",
+      "rows": 4412,
+      "sha256": "409063d3f36381417ad606aef047c12afa883396e9d6cf5d53863874c68901cc"
+    },
+    "hkma_efbn_daily.csv": {
+      "source_mode": "calibrated_demo",
+      "rows": 4412,
+      "sha256": "3317ebcfa6209c54a8bad87c1870493171363dc4de097662646ae52e66fb41ee"
+    },
+    "hkma_mortgage_monthly.csv": {
+      "source_mode": "calibrated_demo",
+      "rows": 203,
+      "sha256": "9e4adae26265f60925bef2e59e4e3990a21b90b4cfe26c84750dce8eb5d040bc"
+    },
+    "hkma_neg_equity_quarterly.csv": {
+      "source_mode": "calibrated_demo",
+      "rows": 68,
+      "sha256": "95b52d0039247feff5abf51b98e96fa3adc48fe248ce532ffaef45fd8a1c1011"
+    },
+    "rvd_segment_monthly.csv": {
+      "source_mode": "calibrated_demo",
+      "rows": 3045,
+      "sha256": "249155145aa740bbf55ec40dd92858eafc7c2afdcc1f91059a4bf76decd1c30f"
+    },
+    "landreg_monthly.csv": {
+      "source_mode": "calibrated_demo",
+      "rows": 203,
+      "sha256": "a361cde1116ea244e542e5493e789a1114e71476719e10d26ae3d86350b3027f"
+    }
+  }
+}

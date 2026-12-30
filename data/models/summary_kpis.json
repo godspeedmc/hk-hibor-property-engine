@@ -1,0 +1,157 @@
+{
+  "var_peak_summary": {
+    "hibor_plus_25bps__secondary_asp_volume": {
+      "peak_lag_month": 2,
+      "cum_6m_pct": -8.13,
+      "cum_12m_pct": -8.7
+    },
+    "hibor_plus_25bps__mortgage_drawdowns": {
+      "peak_lag_month": 2,
+      "cum_6m_pct": -8.26,
+      "cum_12m_pct": -8.95
+    },
+    "hibor_plus_25bps__rvd_price_index": {
+      "peak_lag_month": 2,
+      "cum_6m_pct": -0.73,
+      "cum_12m_pct": -0.93
+    },
+    "hibor_plus_50bps__secondary_asp_volume": {
+      "peak_lag_month": 2,
+      "cum_6m_pct": -16.26,
+      "cum_12m_pct": -17.4
+    },
+    "hibor_plus_50bps__mortgage_drawdowns": {
+      "peak_lag_month": 2,
+      "cum_6m_pct": -16.52,
+      "cum_12m_pct": -17.9
+    },
+    "hibor_plus_50bps__rvd_price_index": {
+      "peak_lag_month": 2,
+      "cum_6m_pct": -1.46,
+      "cum_12m_pct": -1.85
+    },
+    "agg_bal_minus_50b__secondary_asp_volume": {
+      "peak_lag_month": 4,
+      "cum_6m_pct": -21.43,
+      "cum_12m_pct": -24.15
+    },
+    "agg_bal_minus_50b__mortgage_drawdowns": {
+      "peak_lag_month": 1,
+      "cum_6m_pct": -19.21,
+      "cum_12m_pct": -23.45
+    },
+    "agg_bal_minus_50b__rvd_price_index": {
+      "peak_lag_month": 1,
+      "cum_6m_pct": -2.03,
+      "cum_12m_pct": -2.58
+    }
+  },
+  "adl_secondary": {
+    "r2": 0.9189,
+    "peak_lag_months": 1,
+    "eff_rate_semi_elast_100bps_pct": -16.24,
+    "che_lat_long_run_lift_pct": 21.7
+  },
+  "tier_summary": {
+    "Mass Market (Class A/B)": {
+      "avg_rate_elasticity_100bps_pct": -3.39,
+      "avg_gross_yield_pct": 3.4,
+      "avg_pti_policy_adj_pct": 42.25,
+      "avg_che_lat_lift_pct": 28.98,
+      "avg_drawdown_from_peak_pct": -26.86
+    },
+    "Mid-Tier (Class C)": {
+      "avg_rate_elasticity_100bps_pct": -2.28,
+      "avg_gross_yield_pct": 2.74,
+      "avg_pti_policy_adj_pct": 58.06,
+      "avg_che_lat_lift_pct": 20.64,
+      "avg_drawdown_from_peak_pct": -21.69
+    },
+    "Luxury (Class D/E)": {
+      "avg_rate_elasticity_100bps_pct": -2.38,
+      "avg_gross_yield_pct": 2.26,
+      "avg_pti_policy_adj_pct": 83.41,
+      "avg_che_lat_lift_pct": 26.7,
+      "avg_drawdown_from_peak_pct": -20.17
+    }
+  },
+  "survival_medians": {
+    "cap_binding_months": 11.0,
+    "secondary_drought_months": 3.0
+  },
+  "credit_r2": {
+    "delinquency_3m": 0.9689,
+    "neg_equity_log": 0.9697
+  },
+  "flagship_scenarios": {
+    "rate_cut_recovery": {
+      "treasury": {
+        "end_hibor_1m_pct": 1.824,
+        "end_h_plan_cap_pct": 3.0,
+        "end_effective_rate_pct": 3.0,
+        "cap_bound_months_of_12": 12,
+        "avg_nim_compression_bps": 22.8,
+        "annual_nii_impact_hkd_m": -274.2,
+        "cum_12m_approved_hkd_b": 619.41,
+        "approved_delta_pct": 4.3,
+        "cum_12m_drawn_hkd_b": 566.36,
+        "drawn_delta_pct": 3.1,
+        "proj_delinquency_3m_pct": 0.092,
+        "delinquency_delta_bps": -0.8,
+        "proj_neg_equity_cases": 6513,
+        "neg_equity_delta_cases": -1503
+      },
+      "proptech": {
+        "sec_vol_delta_pct": 5.2,
+        "rvd_price_delta_pct": 1.87,
+        "drought_exit_prob_12m_pct": 100.0
+      }
+    },
+    "fed_re_tightening_squeeze": {
+      "treasury": {
+        "end_hibor_1m_pct": 3.574,
+        "end_h_plan_cap_pct": 3.5,
+        "end_effective_rate_pct": 3.5,
+        "cap_bound_months_of_12": 12,
+        "avg_nim_compression_bps": 121.8,
+        "annual_nii_impact_hkd_m": -1461.7,
+        "cum_12m_approved_hkd_b": 563.75,
+        "approved_delta_pct": -5.0,
+        "cum_12m_drawn_hkd_b": 529.72,
+        "drawn_delta_pct": -3.6,
+        "proj_delinquency_3m_pct": 0.108,
+        "delinquency_delta_bps": 0.8,
+        "proj_neg_equity_cases": 9913,
+        "neg_equity_delta_cases": 1897
+      },
+      "proptech": {
+        "sec_vol_delta_pct": -6.0,
+        "rvd_price_delta_pct": -2.11,
+        "drought_exit_prob_12m_pct": 78.2
+      }
+    },
+    "pre_che_lat_counterfactual": {
+      "treasury": {
+        "end_hibor_1m_pct": 2.574,
+        "end_h_plan_cap_pct": 3.25,
+        "end_effective_rate_pct": 3.25,
+        "cap_bound_months_of_12": 12,
+        "avg_nim_compression_bps": 62.4,
+        "annual_nii_impact_hkd_m": -749.2,
+        "cum_12m_approved_hkd_b": 397.36,
+        "approved_delta_pct": -33.1,
+        "cum_12m_drawn_hkd_b": 395.66,
+        "drawn_delta_pct": -28.0,
+        "proj_delinquency_3m_pct": 0.12,
+        "delinquency_delta_bps": 2.0,
+        "proj_neg_equity_cases": 16993,
+        "neg_equity_delta_cases": 8977
+      },
+      "proptech": {
+        "sec_vol_delta_pct": -33.7,
+        "rvd_price_delta_pct": -8.5,
+        "drought_exit_prob_12m_pct": 50.6
+      }
+    }
+  }
+}

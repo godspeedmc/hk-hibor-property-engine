@@ -1,0 +1,204 @@
+year_month,year,month,year_quarter,regime_code,regime_label_en,regime_label_zh,stamp_duty_intensity,stress_test_bps,ltv_cap_mass_pct,ltv_cap_mid_pct,ltv_cap_luxury_pct,is_che_lat,is_uniform_ltv70,is_covid_period,fed_funds_upper_pct,hkma_base_rate_pct,prime_small_p_pct,median_private_hh_income_hkd
+2010-01,2010,1,2010-Q1,pre_ssd_2010,Pre-SSD Baseline (2010),推出辣招前基準 (2010),0,200,70.0,70.0,60.0,0,0,0,0.25,0.5,5.0,27000.0
+2010-02,2010,2,2010-Q1,pre_ssd_2010,Pre-SSD Baseline (2010),推出辣招前基準 (2010),0,200,70.0,70.0,60.0,0,0,0,0.25,0.5,5.0,27150.0
+2010-03,2010,3,2010-Q1,pre_ssd_2010,Pre-SSD Baseline (2010),推出辣招前基準 (2010),0,200,70.0,70.0,60.0,0,0,0,0.25,0.5,5.0,27300.0
+2010-04,2010,4,2010-Q2,pre_ssd_2010,Pre-SSD Baseline (2010),推出辣招前基準 (2010),0,200,70.0,70.0,60.0,0,0,0,0.25,0.5,5.0,27450.0
+2010-05,2010,5,2010-Q2,pre_ssd_2010,Pre-SSD Baseline (2010),推出辣招前基準 (2010),0,200,70.0,70.0,60.0,0,0,0,0.25,0.5,5.0,27600.0
+2010-06,2010,6,2010-Q2,pre_ssd_2010,Pre-SSD Baseline (2010),推出辣招前基準 (2010),0,200,70.0,70.0,60.0,0,0,0,0.25,0.5,5.0,27750.0
+2010-07,2010,7,2010-Q3,pre_ssd_2010,Pre-SSD Baseline (2010),推出辣招前基準 (2010),0,200,70.0,70.0,60.0,0,0,0,0.25,0.5,5.0,27900.0
+2010-08,2010,8,2010-Q3,pre_ssd_2010,Pre-SSD Baseline (2010),推出辣招前基準 (2010),0,200,70.0,70.0,60.0,0,0,0,0.25,0.5,5.0,28050.0
+2010-09,2010,9,2010-Q3,pre_ssd_2010,Pre-SSD Baseline (2010),推出辣招前基準 (2010),0,200,70.0,70.0,60.0,0,0,0,0.25,0.5,5.0,28200.0
+2010-10,2010,10,2010-Q4,pre_ssd_2010,Pre-SSD Baseline (2010),推出辣招前基準 (2010),0,200,70.0,70.0,60.0,0,0,0,0.25,0.5,5.0,28350.0
+2010-11,2010,11,2010-Q4,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,28500.0
+2010-12,2010,12,2010-Q4,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,28650.0
+2011-01,2011,1,2011-Q1,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,28800.0
+2011-02,2011,2,2011-Q1,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,28941.7
+2011-03,2011,3,2011-Q1,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,29083.3
+2011-04,2011,4,2011-Q2,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,29225.0
+2011-05,2011,5,2011-Q2,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,29366.7
+2011-06,2011,6,2011-Q2,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,29508.3
+2011-07,2011,7,2011-Q3,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,29650.0
+2011-08,2011,8,2011-Q3,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,29791.7
+2011-09,2011,9,2011-Q3,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,29933.3
+2011-10,2011,10,2011-Q4,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,30075.0
+2011-11,2011,11,2011-Q4,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,30216.7
+2011-12,2011,12,2011-Q4,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,30358.3
+2012-01,2012,1,2012-Q1,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,30500.0
+2012-02,2012,2,2012-Q1,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,30625.0
+2012-03,2012,3,2012-Q1,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,30750.0
+2012-04,2012,4,2012-Q2,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,30875.0
+2012-05,2012,5,2012-Q2,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,31000.0
+2012-06,2012,6,2012-Q2,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,31125.0
+2012-07,2012,7,2012-Q3,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,31250.0
+2012-08,2012,8,2012-Q3,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,31375.0
+2012-09,2012,9,2012-Q3,ssd_intro,Special Stamp Duty (SSD) & LTV Tightening,引入額外印花稅 (SSD) 及收緊按揭成數,1,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,31500.0
+2012-10,2012,10,2012-Q4,bsd_enhanced_ssd,Buyer's Stamp Duty (15% BSD) & Enhanced SSD,推出買家印花稅 (15% BSD) 及加強版 SSD,2,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,31625.0
+2012-11,2012,11,2012-Q4,bsd_enhanced_ssd,Buyer's Stamp Duty (15% BSD) & Enhanced SSD,推出買家印花稅 (15% BSD) 及加強版 SSD,2,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,31750.0
+2012-12,2012,12,2012-Q4,bsd_enhanced_ssd,Buyer's Stamp Duty (15% BSD) & Enhanced SSD,推出買家印花稅 (15% BSD) 及加強版 SSD,2,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,31875.0
+2013-01,2013,1,2013-Q1,bsd_enhanced_ssd,Buyer's Stamp Duty (15% BSD) & Enhanced SSD,推出買家印花稅 (15% BSD) 及加強版 SSD,2,200,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,32000.0
+2013-02,2013,2,2013-Q1,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,32133.3
+2013-03,2013,3,2013-Q1,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,32266.7
+2013-04,2013,4,2013-Q2,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,32400.0
+2013-05,2013,5,2013-Q2,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,32533.3
+2013-06,2013,6,2013-Q2,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,32666.7
+2013-07,2013,7,2013-Q3,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,32800.0
+2013-08,2013,8,2013-Q3,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,32933.3
+2013-09,2013,9,2013-Q3,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,33066.7
+2013-10,2013,10,2013-Q4,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,33200.0
+2013-11,2013,11,2013-Q4,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,33333.3
+2013-12,2013,12,2013-Q4,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,33466.7
+2014-01,2014,1,2014-Q1,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,33600.0
+2014-02,2014,2,2014-Q1,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,33716.7
+2014-03,2014,3,2014-Q1,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,33833.3
+2014-04,2014,4,2014-Q2,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,33950.0
+2014-05,2014,5,2014-Q2,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,34066.7
+2014-06,2014,6,2014-Q2,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,34183.3
+2014-07,2014,7,2014-Q3,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,34300.0
+2014-08,2014,8,2014-Q3,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,34416.7
+2014-09,2014,9,2014-Q3,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,34533.3
+2014-10,2014,10,2014-Q4,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,34650.0
+2014-11,2014,11,2014-Q4,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,34766.7
+2014-12,2014,12,2014-Q4,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,34883.3
+2015-01,2015,1,2015-Q1,dsd_stress300,Doubled Ad Valorem Stamp Duty (DSD) & +300bps Stress Test,雙倍印花稅 (DSD) 及壓力測試加息3厘,3,300,70.0,60.0,50.0,0,0,0,0.25,0.5,5.0,35000.0
+2015-02,2015,2,2015-Q1,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.25,0.5,5.0,35066.7
+2015-03,2015,3,2015-Q1,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.25,0.5,5.0,35133.3
+2015-04,2015,4,2015-Q2,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.25,0.5,5.0,35200.0
+2015-05,2015,5,2015-Q2,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.25,0.5,5.0,35266.7
+2015-06,2015,6,2015-Q2,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.25,0.5,5.0,35333.3
+2015-07,2015,7,2015-Q3,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.25,0.5,5.0,35400.0
+2015-08,2015,8,2015-Q3,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.25,0.5,5.0,35466.7
+2015-09,2015,9,2015-Q3,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.25,0.5,5.0,35533.3
+2015-10,2015,10,2015-Q4,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.25,0.5,5.0,35600.0
+2015-11,2015,11,2015-Q4,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.25,0.5,5.0,35666.7
+2015-12,2015,12,2015-Q4,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.5,1.0,5.0,35733.3
+2016-01,2016,1,2016-Q1,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.5,1.0,5.0,35800.0
+2016-02,2016,2,2016-Q1,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.5,1.0,5.0,35916.7
+2016-03,2016,3,2016-Q1,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.5,1.0,5.0,36033.3
+2016-04,2016,4,2016-Q2,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.5,1.0,5.0,36150.0
+2016-05,2016,5,2016-Q2,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.5,1.0,5.0,36266.7
+2016-06,2016,6,2016-Q2,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.5,1.0,5.0,36383.3
+2016-07,2016,7,2016-Q3,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.5,1.0,5.0,36500.0
+2016-08,2016,8,2016-Q3,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.5,1.0,5.0,36616.7
+2016-09,2016,9,2016-Q3,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.5,1.0,5.0,36733.3
+2016-10,2016,10,2016-Q4,hkma_r7_ltv60,HKMA Round 7: Mass-Market LTV Cut to 60% (<=HK$7M),金管局第七輪逆周期措施：700萬以下物業按揭成數降至60%,3,300,60.0,60.0,50.0,0,0,0,0.5,1.0,5.0,36850.0
+2016-11,2016,11,2016-Q4,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,0.5,1.0,5.0,36966.7
+2016-12,2016,12,2016-Q4,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,0.75,1.25,5.0,37083.3
+2017-01,2017,1,2017-Q1,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,0.75,1.25,5.0,37200.0
+2017-02,2017,2,2017-Q1,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,0.75,1.25,5.0,37350.0
+2017-03,2017,3,2017-Q1,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,1.0,1.5,5.0,37500.0
+2017-04,2017,4,2017-Q2,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,1.0,1.5,5.0,37650.0
+2017-05,2017,5,2017-Q2,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,1.0,1.5,5.0,37800.0
+2017-06,2017,6,2017-Q2,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,1.25,1.75,5.0,37950.0
+2017-07,2017,7,2017-Q3,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,1.25,1.75,5.0,38100.0
+2017-08,2017,8,2017-Q3,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,1.25,1.75,5.0,38250.0
+2017-09,2017,9,2017-Q3,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,1.25,1.75,5.0,38400.0
+2017-10,2017,10,2017-Q4,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,1.25,1.75,5.0,38550.0
+2017-11,2017,11,2017-Q4,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,1.25,1.75,5.0,38700.0
+2017-12,2017,12,2017-Q4,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,1.5,2.0,5.0,38850.0
+2018-01,2018,1,2018-Q1,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,1.5,2.0,5.0,39000.0
+2018-02,2018,2,2018-Q1,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,1.5,2.0,5.0,39083.3
+2018-03,2018,3,2018-Q1,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,1.75,2.25,5.0,39166.7
+2018-04,2018,4,2018-Q2,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,1.75,2.25,5.0,39250.0
+2018-05,2018,5,2018-Q2,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,1.75,2.25,5.0,39333.3
+2018-06,2018,6,2018-Q2,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,2.0,2.5,5.0,39416.7
+2018-07,2018,7,2018-Q3,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,2.0,2.5,5.0,39500.0
+2018-08,2018,8,2018-Q3,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,2.0,2.5,5.0,39583.3
+2018-09,2018,9,2018-Q3,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,2.25,2.75,5.125,39666.7
+2018-10,2018,10,2018-Q4,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,2.25,2.75,5.125,39750.0
+2018-11,2018,11,2018-Q4,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,2.25,2.75,5.125,39833.3
+2018-12,2018,12,2018-Q4,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,2.5,3.0,5.125,39916.7
+2019-01,2019,1,2019-Q1,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,2.5,3.0,5.125,40000.0
+2019-02,2019,2,2019-Q1,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,2.5,3.0,5.125,39850.0
+2019-03,2019,3,2019-Q1,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,2.5,3.0,5.125,39700.0
+2019-04,2019,4,2019-Q2,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,2.5,3.0,5.125,39550.0
+2019-05,2019,5,2019-Q2,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,2.5,3.0,5.125,39400.0
+2019-06,2019,6,2019-Q2,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,2.5,3.0,5.125,39250.0
+2019-07,2019,7,2019-Q3,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,2.5,3.0,5.125,39100.0
+2019-08,2019,8,2019-Q3,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,2.25,2.75,5.125,38950.0
+2019-09,2019,9,2019-Q3,flat_15_avd,15% Flat New Residential Stamp Duty (NRSD),劃一15%新住宅印花稅 (NRSD),4,300,60.0,60.0,50.0,0,0,0,2.0,2.5,5.125,38800.0
+2019-10,2019,10,2019-Q4,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,0,2.0,2.5,5.125,38650.0
+2019-11,2019,11,2019-Q4,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,0,1.75,2.25,5.0,38500.0
+2019-12,2019,12,2019-Q4,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,0,1.75,2.25,5.0,38350.0
+2020-01,2020,1,2020-Q1,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,0,1.75,2.25,5.0,38200.0
+2020-02,2020,2,2020-Q1,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,1.75,2.25,5.0,38300.0
+2020-03,2020,3,2020-Q1,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,38400.0
+2020-04,2020,4,2020-Q2,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,38500.0
+2020-05,2020,5,2020-Q2,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,38600.0
+2020-06,2020,6,2020-Q2,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,38700.0
+2020-07,2020,7,2020-Q3,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,38800.0
+2020-08,2020,8,2020-Q3,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,38900.0
+2020-09,2020,9,2020-Q3,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,39000.0
+2020-10,2020,10,2020-Q4,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,39100.0
+2020-11,2020,11,2020-Q4,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,39200.0
+2020-12,2020,12,2020-Q4,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,39300.0
+2021-01,2021,1,2021-Q1,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,39400.0
+2021-02,2021,2,2021-Q1,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,39433.3
+2021-03,2021,3,2021-Q1,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,39466.7
+2021-04,2021,4,2021-Q2,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,39500.0
+2021-05,2021,5,2021-Q2,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,39533.3
+2021-06,2021,6,2021-Q2,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,39566.7
+2021-07,2021,7,2021-Q3,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,39600.0
+2021-08,2021,8,2021-Q3,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,39633.3
+2021-09,2021,9,2021-Q3,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,39666.7
+2021-10,2021,10,2021-Q4,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,39700.0
+2021-11,2021,11,2021-Q4,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,39733.3
+2021-12,2021,12,2021-Q4,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,39766.7
+2022-01,2022,1,2022-Q1,lam_plan_mip,Policy Address 'Lam Plan': MIP 80–90% LTV up to HK$10M,"林鄭Plan：放寬按保樓價上限至1,000萬",4,300,80.0,65.0,50.0,0,0,1,0.25,0.5,5.0,39800.0
+2022-02,2022,2,2022-Q1,chan_plan_mip,Budget 'Paul Chan Plan': MIP 80–90% LTV up to HK$12M,"波叔Plan：放寬按保上限至1,200萬",4,300,80.0,70.0,50.0,0,0,1,0.25,0.5,5.0,39916.7
+2022-03,2022,3,2022-Q1,chan_plan_mip,Budget 'Paul Chan Plan': MIP 80–90% LTV up to HK$12M,"波叔Plan：放寬按保上限至1,200萬",4,300,80.0,70.0,50.0,0,0,1,0.5,1.0,5.0,40033.3
+2022-04,2022,4,2022-Q2,chan_plan_mip,Budget 'Paul Chan Plan': MIP 80–90% LTV up to HK$12M,"波叔Plan：放寬按保上限至1,200萬",4,300,80.0,70.0,50.0,0,0,1,0.5,1.0,5.0,40150.0
+2022-05,2022,5,2022-Q2,chan_plan_mip,Budget 'Paul Chan Plan': MIP 80–90% LTV up to HK$12M,"波叔Plan：放寬按保上限至1,200萬",4,300,80.0,70.0,50.0,0,0,1,1.0,1.5,5.0,40266.7
+2022-06,2022,6,2022-Q2,chan_plan_mip,Budget 'Paul Chan Plan': MIP 80–90% LTV up to HK$12M,"波叔Plan：放寬按保上限至1,200萬",4,300,80.0,70.0,50.0,0,0,1,1.75,2.25,5.0,40383.3
+2022-07,2022,7,2022-Q3,chan_plan_mip,Budget 'Paul Chan Plan': MIP 80–90% LTV up to HK$12M,"波叔Plan：放寬按保上限至1,200萬",4,300,80.0,70.0,50.0,0,0,1,2.5,3.0,5.0,40500.0
+2022-08,2022,8,2022-Q3,chan_plan_mip,Budget 'Paul Chan Plan': MIP 80–90% LTV up to HK$12M,"波叔Plan：放寬按保上限至1,200萬",4,300,80.0,70.0,50.0,0,0,1,2.5,3.0,5.0,40616.7
+2022-09,2022,9,2022-Q3,stress_cut_200,HKMA Stress Test Reduced from +300bps to +200bps,金管局下調壓力測試要求由3厘減至2厘,4,200,80.0,70.0,50.0,0,0,1,3.25,3.75,5.125,40733.3
+2022-10,2022,10,2022-Q4,stress_cut_200,HKMA Stress Test Reduced from +300bps to +200bps,金管局下調壓力測試要求由3厘減至2厘,4,200,80.0,70.0,50.0,0,0,1,3.25,3.75,5.125,40850.0
+2022-11,2022,11,2022-Q4,stress_cut_200,HKMA Stress Test Reduced from +300bps to +200bps,金管局下調壓力測試要求由3厘減至2厘,4,200,80.0,70.0,50.0,0,0,1,4.0,4.5,5.375,40966.7
+2022-12,2022,12,2022-Q4,stress_cut_200,HKMA Stress Test Reduced from +300bps to +200bps,金管局下調壓力測試要求由3厘減至2厘,4,200,80.0,70.0,50.0,0,0,1,4.5,5.0,5.625,41083.3
+2023-01,2023,1,2023-Q1,stress_cut_200,HKMA Stress Test Reduced from +300bps to +200bps,金管局下調壓力測試要求由3厘減至2厘,4,200,80.0,70.0,50.0,0,0,0,4.5,5.0,5.625,41200.0
+2023-02,2023,2,2023-Q1,stress_cut_200,HKMA Stress Test Reduced from +300bps to +200bps,金管局下調壓力測試要求由3厘減至2厘,4,200,80.0,70.0,50.0,0,0,0,4.75,5.25,5.625,41300.0
+2023-03,2023,3,2023-Q1,stress_cut_200,HKMA Stress Test Reduced from +300bps to +200bps,金管局下調壓力測試要求由3厘減至2厘,4,200,80.0,70.0,50.0,0,0,0,5.0,5.5,5.625,41400.0
+2023-04,2023,4,2023-Q2,stress_cut_200,HKMA Stress Test Reduced from +300bps to +200bps,金管局下調壓力測試要求由3厘減至2厘,4,200,80.0,70.0,50.0,0,0,0,5.0,5.5,5.625,41500.0
+2023-05,2023,5,2023-Q2,stress_cut_200,HKMA Stress Test Reduced from +300bps to +200bps,金管局下調壓力測試要求由3厘減至2厘,4,200,80.0,70.0,50.0,0,0,0,5.25,5.75,5.75,41600.0
+2023-06,2023,6,2023-Q2,stress_cut_200,HKMA Stress Test Reduced from +300bps to +200bps,金管局下調壓力測試要求由3厘減至2厘,4,200,80.0,70.0,50.0,0,0,0,5.25,5.75,5.75,41700.0
+2023-07,2023,7,2023-Q3,ltv_70_15m,HKMA LTV Raised to 70% for Self-Use Homes <=HK$15M,"放寬1,500萬以下自住物業按揭成數至70%",4,200,80.0,70.0,60.0,0,0,0,5.5,6.0,5.875,41800.0
+2023-08,2023,8,2023-Q3,ltv_70_15m,HKMA LTV Raised to 70% for Self-Use Homes <=HK$15M,"放寬1,500萬以下自住物業按揭成數至70%",4,200,80.0,70.0,60.0,0,0,0,5.5,6.0,5.875,41900.0
+2023-09,2023,9,2023-Q3,ltv_70_15m,HKMA LTV Raised to 70% for Self-Use Homes <=HK$15M,"放寬1,500萬以下自住物業按揭成數至70%",4,200,80.0,70.0,60.0,0,0,0,5.5,6.0,5.875,42000.0
+2023-10,2023,10,2023-Q4,half_spicy,Policy Address 'Half-Spicy' Relief (BSD/NRSD Halved to 7.5%),施政報告減辣：BSD及NRSD稅率減半至7.5%,2,200,80.0,70.0,60.0,0,0,0,5.5,6.0,5.875,42100.0
+2023-11,2023,11,2023-Q4,half_spicy,Policy Address 'Half-Spicy' Relief (BSD/NRSD Halved to 7.5%),施政報告減辣：BSD及NRSD稅率減半至7.5%,2,200,80.0,70.0,60.0,0,0,0,5.5,6.0,5.875,42200.0
+2023-12,2023,12,2023-Q4,half_spicy,Policy Address 'Half-Spicy' Relief (BSD/NRSD Halved to 7.5%),施政報告減辣：BSD及NRSD稅率減半至7.5%,2,200,80.0,70.0,60.0,0,0,0,5.5,6.0,5.875,42300.0
+2024-01,2024,1,2024-Q1,half_spicy,Policy Address 'Half-Spicy' Relief (BSD/NRSD Halved to 7.5%),施政報告減辣：BSD及NRSD稅率減半至7.5%,2,200,80.0,70.0,60.0,0,0,0,5.5,6.0,5.875,42400.0
+2024-02,2024,2,2024-Q1,che_lat_2024,"Full Withdrawal of Spicy Measures (撤辣), 70% LTV <=HK$30M & Stress-Test Suspension","財政預算案全面撤辣、3,000萬以下按揭成數70%及暫停壓力測試",0,0,80.0,70.0,70.0,1,0,0,5.5,6.0,5.875,42475.0
+2024-03,2024,3,2024-Q1,che_lat_2024,"Full Withdrawal of Spicy Measures (撤辣), 70% LTV <=HK$30M & Stress-Test Suspension","財政預算案全面撤辣、3,000萬以下按揭成數70%及暫停壓力測試",0,0,80.0,70.0,70.0,1,0,0,5.5,6.0,5.875,42550.0
+2024-04,2024,4,2024-Q2,che_lat_2024,"Full Withdrawal of Spicy Measures (撤辣), 70% LTV <=HK$30M & Stress-Test Suspension","財政預算案全面撤辣、3,000萬以下按揭成數70%及暫停壓力測試",0,0,80.0,70.0,70.0,1,0,0,5.5,6.0,5.875,42625.0
+2024-05,2024,5,2024-Q2,che_lat_2024,"Full Withdrawal of Spicy Measures (撤辣), 70% LTV <=HK$30M & Stress-Test Suspension","財政預算案全面撤辣、3,000萬以下按揭成數70%及暫停壓力測試",0,0,80.0,70.0,70.0,1,0,0,5.5,6.0,5.875,42700.0
+2024-06,2024,6,2024-Q2,che_lat_2024,"Full Withdrawal of Spicy Measures (撤辣), 70% LTV <=HK$30M & Stress-Test Suspension","財政預算案全面撤辣、3,000萬以下按揭成數70%及暫停壓力測試",0,0,80.0,70.0,70.0,1,0,0,5.5,6.0,5.875,42775.0
+2024-07,2024,7,2024-Q3,che_lat_2024,"Full Withdrawal of Spicy Measures (撤辣), 70% LTV <=HK$30M & Stress-Test Suspension","財政預算案全面撤辣、3,000萬以下按揭成數70%及暫停壓力測試",0,0,80.0,70.0,70.0,1,0,0,5.5,6.0,5.875,42850.0
+2024-08,2024,8,2024-Q3,che_lat_2024,"Full Withdrawal of Spicy Measures (撤辣), 70% LTV <=HK$30M & Stress-Test Suspension","財政預算案全面撤辣、3,000萬以下按揭成數70%及暫停壓力測試",0,0,80.0,70.0,70.0,1,0,0,5.5,6.0,5.875,42925.0
+2024-09,2024,9,2024-Q3,che_lat_2024,"Full Withdrawal of Spicy Measures (撤辣), 70% LTV <=HK$30M & Stress-Test Suspension","財政預算案全面撤辣、3,000萬以下按揭成數70%及暫停壓力測試",0,0,80.0,70.0,70.0,1,0,0,5.0,5.5,5.625,43000.0
+2024-10,2024,10,2024-Q4,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,5.0,5.5,5.625,43075.0
+2024-11,2024,11,2024-Q4,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,4.75,5.25,5.375,43150.0
+2024-12,2024,12,2024-Q4,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,4.5,5.0,5.25,43225.0
+2025-01,2025,1,2025-Q1,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,4.5,5.0,5.25,43300.0
+2025-02,2025,2,2025-Q1,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,4.5,5.0,5.25,43366.7
+2025-03,2025,3,2025-Q1,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,4.5,5.0,5.25,43433.3
+2025-04,2025,4,2025-Q2,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,4.5,5.0,5.25,43500.0
+2025-05,2025,5,2025-Q2,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,4.5,5.0,5.25,43566.7
+2025-06,2025,6,2025-Q2,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,4.5,5.0,5.25,43633.3
+2025-07,2025,7,2025-Q3,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,4.5,5.0,5.25,43700.0
+2025-08,2025,8,2025-Q3,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,4.5,5.0,5.25,43766.7
+2025-09,2025,9,2025-Q3,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,4.25,4.75,5.125,43833.3
+2025-10,2025,10,2025-Q4,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,4.25,4.75,5.125,43900.0
+2025-11,2025,11,2025-Q4,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,4.0,4.5,5.0,43966.7
+2025-12,2025,12,2025-Q4,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,3.75,4.25,5.0,44033.3
+2026-01,2026,1,2026-Q1,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,3.75,4.25,5.0,44100.0
+2026-02,2026,2,2026-Q1,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,3.75,4.25,5.0,44173.5
+2026-03,2026,3,2026-Q1,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,3.75,4.25,5.0,44247.0
+2026-04,2026,4,2026-Q2,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,3.75,4.25,5.0,44320.5
+2026-05,2026,5,2026-Q2,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,3.75,4.25,5.0,44394.0
+2026-06,2026,6,2026-Q2,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,3.75,4.25,5.0,44467.5
+2026-07,2026,7,2026-Q3,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,3.75,4.25,5.0,44541.0
+2026-08,2026,8,2026-Q3,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,3.75,4.25,5.0,44614.5
+2026-09,2026,9,2026-Q3,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,3.75,4.25,5.0,44688.0
+2026-10,2026,10,2026-Q4,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,3.75,4.25,5.0,44761.5
+2026-11,2026,11,2026-Q4,uniform_ltv70,Policy Address: Uniform 70% LTV & 50% DSR Across All Residential Properties,施政報告：劃一所有住宅物業按揭成數上限至70%及供款入息比率50%,0,0,80.0,70.0,70.0,1,1,0,3.75,4.25,5.0,44835.0

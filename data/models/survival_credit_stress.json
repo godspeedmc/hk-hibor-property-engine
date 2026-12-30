@@ -1,0 +1,373 @@
+{
+  "engine": "offline_km_cox_ph",
+  "kaplan_meier": {
+    "cap_binding": {
+      "curve": [
+        {
+          "time": 0.0,
+          "survival": 1.0,
+          "se": 0.0,
+          "at_risk": 3.0,
+          "events": 0.0
+        },
+        {
+          "time": 1.0,
+          "survival": 0.6667,
+          "se": 0.2722,
+          "at_risk": 3.0,
+          "events": 1.0
+        },
+        {
+          "time": 11.0,
+          "survival": 0.3333,
+          "se": 0.2722,
+          "at_risk": 2.0,
+          "events": 1.0
+        }
+      ],
+      "median_duration": 11.0,
+      "n_spells": 3,
+      "n_events": 2,
+      "spells": [
+        {
+          "spell_type": "cap_binding",
+          "spell_id": 1.0,
+          "start_month": "2018-11",
+          "end_month": "2019-09",
+          "duration_months": 11.0,
+          "is_resolved": 1.0,
+          "peak_hibor_1m": 2.526,
+          "min_agg_balance_hkd_m": 53490.4,
+          "cum_hibor_change_pct": 0.221,
+          "policy_easing_catalyst": 0.0
+        },
+        {
+          "spell_type": "cap_binding",
+          "spell_id": 2.0,
+          "start_month": "2019-11",
+          "end_month": "2019-11",
+          "duration_months": 1.0,
+          "is_resolved": 1.0,
+          "peak_hibor_1m": 1.955,
+          "min_agg_balance_hkd_m": 55046.7,
+          "cum_hibor_change_pct": 0.0,
+          "policy_easing_catalyst": 0.0
+        },
+        {
+          "spell_type": "cap_binding",
+          "spell_id": 3.0,
+          "start_month": "2022-10",
+          "end_month": "2026-11",
+          "duration_months": 50.0,
+          "is_resolved": 0.0,
+          "peak_hibor_1m": 5.835,
+          "min_agg_balance_hkd_m": 44084.3,
+          "cum_hibor_change_pct": -0.071,
+          "policy_easing_catalyst": 1.0
+        }
+      ]
+    },
+    "secondary_drought": {
+      "curve": [
+        {
+          "time": 0.0,
+          "survival": 1.0,
+          "se": 0.0,
+          "at_risk": 13.0,
+          "events": 0.0
+        },
+        {
+          "time": 1.0,
+          "survival": 0.8462,
+          "se": 0.1001,
+          "at_risk": 13.0,
+          "events": 2.0
+        },
+        {
+          "time": 2.0,
+          "survival": 0.6923,
+          "se": 0.128,
+          "at_risk": 11.0,
+          "events": 2.0
+        },
+        {
+          "time": 3.0,
+          "survival": 0.3846,
+          "se": 0.1349,
+          "at_risk": 9.0,
+          "events": 4.0
+        },
+        {
+          "time": 4.0,
+          "survival": 0.3077,
+          "se": 0.128,
+          "at_risk": 5.0,
+          "events": 1.0
+        },
+        {
+          "time": 7.0,
+          "survival": 0.2308,
+          "se": 0.1169,
+          "at_risk": 4.0,
+          "events": 1.0
+        },
+        {
+          "time": 12.0,
+          "survival": 0.1538,
+          "se": 0.1001,
+          "at_risk": 3.0,
+          "events": 1.0
+        },
+        {
+          "time": 14.0,
+          "survival": 0.0769,
+          "se": 0.0739,
+          "at_risk": 2.0,
+          "events": 1.0
+        },
+        {
+          "time": 18.0,
+          "survival": 0.0,
+          "se": 0.0,
+          "at_risk": 1.0,
+          "events": 1.0
+        }
+      ],
+      "median_duration": 3.0,
+      "n_spells": 13,
+      "n_events": 13,
+      "spells": [
+        {
+          "spell_type": "secondary_drought",
+          "spell_id": 1.0,
+          "start_month": "2011-01",
+          "end_month": "2011-04",
+          "duration_months": 4.0,
+          "is_resolved": 1.0,
+          "peak_hibor_1m": 0.219,
+          "min_agg_balance_hkd_m": 150084.9,
+          "cum_hibor_change_pct": 0.003,
+          "policy_easing_catalyst": 0.0
+        },
+        {
+          "spell_type": "secondary_drought",
+          "spell_id": 2.0,
+          "start_month": "2011-09",
+          "end_month": "2011-10",
+          "duration_months": 2.0,
+          "is_resolved": 1.0,
+          "peak_hibor_1m": 0.153,
+          "min_agg_balance_hkd_m": 148404.8,
+          "cum_hibor_change_pct": 0.013,
+          "policy_easing_catalyst": 0.0
+        },
+        {
+          "spell_type": "secondary_drought",
+          "spell_id": 3.0,
+          "start_month": "2012-01",
+          "end_month": "2012-03",
+          "duration_months": 3.0,
+          "is_resolved": 1.0,
+          "peak_hibor_1m": 0.087,
+          "min_agg_balance_hkd_m": 143688.6,
+          "cum_hibor_change_pct": 0.002,
+          "policy_easing_catalyst": 0.0
+        },
+        {
+          "spell_type": "secondary_drought",
+          "spell_id": 4.0,
+          "start_month": "2012-12",
+          "end_month": "2013-06",
+          "duration_months": 7.0,
+          "is_resolved": 1.0,
+          "peak_hibor_1m": 0.153,
+          "min_agg_balance_hkd_m": 198671.0,
+          "cum_hibor_change_pct": 0.093,
+          "policy_easing_catalyst": 0.0
+        },
+        {
+          "spell_type": "secondary_drought",
+          "spell_id": 5.0,
+          "start_month": "2013-10",
+          "end_month": "2015-03",
+          "duration_months": 18.0,
+          "is_resolved": 1.0,
+          "peak_hibor_1m": 0.249,
+          "min_agg_balance_hkd_m": 242433.3,
+          "cum_hibor_change_pct": 0.006,
+          "policy_easing_catalyst": 0.0
+        },
+        {
+          "spell_type": "secondary_drought",
+          "spell_id": 6.0,
+          "start_month": "2015-09",
+          "end_month": "2015-11",
+          "duration_months": 3.0,
+          "is_resolved": 1.0,
+          "peak_hibor_1m": 0.119,
+          "min_agg_balance_hkd_m": 374791.6,
+          "cum_hibor_change_pct": -0.056,
+          "policy_easing_catalyst": 0.0
+        },
+        {
+          "spell_type": "secondary_drought",
+          "spell_id": 7.0,
+          "start_month": "2016-03",
+          "end_month": "2016-04",
+          "duration_months": 2.0,
+          "is_resolved": 1.0,
+          "peak_hibor_1m": 0.226,
+          "min_agg_balance_hkd_m": 304803.1,
+          "cum_hibor_change_pct": -0.1,
+          "policy_easing_catalyst": 0.0
+        },
+        {
+          "spell_type": "secondary_drought",
+          "spell_id": 8.0,
+          "start_month": "2017-02",
+          "end_month": "2017-04",
+          "duration_months": 3.0,
+          "is_resolved": 1.0,
+          "peak_hibor_1m": 0.302,
+          "min_agg_balance_hkd_m": 211499.0,
+          "cum_hibor_change_pct": -0.011,
+          "policy_easing_catalyst": 0.0
+        },
+        {
+          "spell_type": "secondary_drought",
+          "spell_id": 9.0,
+          "start_month": "2017-09",
+          "end_month": "2017-09",
+          "duration_months": 1.0,
+          "is_resolved": 1.0,
+          "peak_hibor_1m": 0.409,
+          "min_agg_balance_hkd_m": 185676.5,
+          "cum_hibor_change_pct": 0.0,
+          "policy_easing_catalyst": 0.0
+        },
+        {
+          "spell_type": "secondary_drought",
+          "spell_id": 10.0,
+          "start_month": "2018-02",
+          "end_month": "2018-04",
+          "duration_months": 3.0,
+          "is_resolved": 1.0,
+          "peak_hibor_1m": 1.111,
+          "min_agg_balance_hkd_m": 126226.1,
+          "cum_hibor_change_pct": 0.274,
+          "policy_easing_catalyst": 0.0
+        },
+        {
+          "spell_type": "secondary_drought",
+          "spell_id": 11.0,
+          "start_month": "2018-09",
+          "end_month": "2019-10",
+          "duration_months": 14.0,
+          "is_resolved": 1.0,
+          "peak_hibor_1m": 2.526,
+          "min_agg_balance_hkd_m": 53490.4,
+          "cum_hibor_change_pct": 0.482,
+          "policy_easing_catalyst": 0.0
+        },
+        {
+          "spell_type": "secondary_drought",
+          "spell_id": 12.0,
+          "start_month": "2022-04",
+          "end_month": "2022-04",
+          "duration_months": 1.0,
+          "is_resolved": 1.0,
+          "peak_hibor_1m": 0.06,
+          "min_agg_balance_hkd_m": 339158.3,
+          "cum_hibor_change_pct": 0.0,
+          "policy_easing_catalyst": 0.0
+        },
+        {
+          "spell_type": "secondary_drought",
+          "spell_id": 13.0,
+          "start_month": "2022-09",
+          "end_month": "2023-08",
+          "duration_months": 12.0,
+          "is_resolved": 1.0,
+          "peak_hibor_1m": 5.595,
+          "min_agg_balance_hkd_m": 44772.3,
+          "cum_hibor_change_pct": 3.352,
+          "policy_easing_catalyst": 0.0
+        }
+      ]
+    }
+  },
+  "cox_drought_exit": {
+    "n_drought_months": 73,
+    "n_recoveries": 73,
+    "covariates": [
+      {
+        "covariate": "hibor_3m_cut_pp",
+        "beta": 0.9384,
+        "se": 0.4147,
+        "hazard_ratio": 2.5559,
+        "p_value": 0.0237
+      },
+      {
+        "covariate": "agg_balance_3m_log_growth",
+        "beta": 0.1133,
+        "se": 0.9079,
+        "hazard_ratio": 1.12,
+        "p_value": 0.9007
+      },
+      {
+        "covariate": "macroprudential_easing_flag",
+        "beta": 1.1803,
+        "se": 0.455,
+        "hazard_ratio": 3.2553,
+        "p_value": 0.0095
+      }
+    ]
+  },
+  "delinquency_model": {
+    "nobs": 199,
+    "r2": 0.9689,
+    "features": [
+      "intercept",
+      "price_drawdown_36m_pct",
+      "eff_rate_excess_lag3",
+      "avg_ltv_excess_55"
+    ],
+    "beta": [
+      0.02562,
+      0.0024,
+      0.01243,
+      0.0007
+    ],
+    "pval": [
+      0.0,
+      0.0,
+      0.0,
+      0.0013
+    ]
+  },
+  "neg_equity_model": {
+    "nobs": 199,
+    "r2": 0.9697,
+    "features": [
+      "intercept",
+      "price_drawdown_36m_pct",
+      "drawdown_excess_high_ltv",
+      "eff_rate_gap",
+      "avg_ltv_excess_55"
+    ],
+    "beta": [
+      0.9034,
+      0.56302,
+      -0.37788,
+      0.54159,
+      0.09179
+    ],
+    "pval": [
+      0.0,
+      0.0,
+      0.0,
+      0.0002,
+      0.0011
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+segment_id,flat_class,region_code,region_name_en,region_name_zh,typical_area_sqm,market_tier,market_tier_zh
+A_HKI,A,HKI,Hong Kong Island,香港島,32.0,Mass Market,中小型住宅/上車盤
+A_KLN,A,KLN,Kowloon,九龍,32.0,Mass Market,中小型住宅/上車盤
+A_NT,A,NT,New Territories,新界,32.0,Mass Market,中小型住宅/上車盤
+B_HKI,B,HKI,Hong Kong Island,香港島,52.0,Mass Market,中小型住宅/上車盤
+B_KLN,B,KLN,Kowloon,九龍,52.0,Mass Market,中小型住宅/上車盤
+B_NT,B,NT,New Territories,新界,52.0,Mass Market,中小型住宅/上車盤
+C_HKI,C,HKI,Hong Kong Island,香港島,82.0,Mid-Tier,中型換樓盤
+C_KLN,C,KLN,Kowloon,九龍,82.0,Mid-Tier,中型換樓盤
+C_NT,C,NT,New Territories,新界,82.0,Mid-Tier,中型換樓盤
+D_HKI,D,HKI,Hong Kong Island,香港島,122.0,Luxury,大型豪宅
+D_KLN,D,KLN,Kowloon,九龍,122.0,Luxury,大型豪宅
+D_NT,D,NT,New Territories,新界,122.0,Luxury,大型豪宅
+E_HKI,E,HKI,Hong Kong Island,香港島,185.0,Ultra-Luxury,超級豪宅
+E_KLN,E,KLN,Kowloon,九龍,185.0,Ultra-Luxury,超級豪宅
+E_NT,E,NT,New Territories,新界,185.0,Ultra-Luxury,超級豪宅
